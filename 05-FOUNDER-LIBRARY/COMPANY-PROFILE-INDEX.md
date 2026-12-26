@@ -7,8 +7,8 @@
 
 | Batch | Companies | Status |
 |---|---|---|
-| AI and developer tools — batch 1 | Mercor, Cursor, Lovable, Gamma | Complete first research pass |
-| AI and developer tools — batch 2 | Cognition, Perplexity, Harvey, ElevenLabs, Thinking Machines, Character.AI, Scale AI, Replit, Base44, Cohere, Mistral, Sierra, Adept, Crusoe, Suno | Queued |
+| AI and developer tools — batch 1 | Mercor, Cursor, Lovable, Gamma | First profile and funding pass complete; verify source updates before external use |
+| AI and developer tools — batch 2 | Cognition, Perplexity, Harvey, ElevenLabs, Replit, Mistral, Sierra | First profile and funding pass complete |\n| AI and developer tools — batch 3 | Thinking Machines, Character.AI, Scale AI, Base44, Cohere, Adept, Crusoe, Suno | Queued |
 | Software and SaaS | Stripe, Vercel, Figma, Shopify, Canva, StackBlitz, Gusto, Rippling, Deel, Flexport, Superhuman, 37signals, Kit, beehiiv, Pieter Levels, Gumroad | Queued |
 | Fintech | Moniepoint, Paystack, PiggyVest, Chowdeck, Kuda, Flutterwave, Paga, Interswitch, Zerodha, CRED, Coinbase, Robinhood, Revolut, Nubank, Wise, Kalshi | Queued |
 | Marketplaces | Airbnb, DoorDash, OYO, Gojek, Grab, Rappi, Mercado Libre, Instacart, Lyft, Sea | Queued |
@@ -44,3 +44,9 @@ Each profile should answer:
 7. What can a small founder replicate without copying the company's capital, team size or market timing?
 
 **Source hierarchy:** regulatory filings and audited accounts; company statements; direct interviews; reputable financial/business reporting; reputable third-party estimates. Always label the source type and date. Recheck figures before using them in an investor deck or client-facing document.
+
+
+## Batch 2 profile links
+
+- [Cognition, Perplexity, Harvey, Mistral, ElevenLabs, Replit and Sierra — profiles and funding](../06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-2-FUNDING.md)
+- [Funding history appendix for Mercor, Cursor, Lovable and Gamma](../06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-1.md#funding-and-investor-histories--batch-1)
