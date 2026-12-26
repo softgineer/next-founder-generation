@@ -8,7 +8,8 @@
 | Batch | Companies | Status |
 |---|---|---|
 | AI and developer tools — batch 1 | Mercor, Cursor, Lovable, Gamma | First profile and funding pass complete; verify source updates before external use |
-| AI and developer tools — batch 2 | Cognition, Perplexity, Harvey, ElevenLabs, Replit, Mistral, Sierra | First profile and funding pass complete |\n| AI and developer tools — batch 3 | Thinking Machines, Character.AI, Scale AI, Base44, Cohere, Adept, Crusoe, Suno | Queued |
+| AI and developer tools — batch 2 | Cognition, Perplexity, Harvey, ElevenLabs, Replit, Mistral, Sierra | First profile and funding pass complete | 
+| AI and developer tools — batch 3 | Thinking Machines, Character.AI, Scale AI, Base44, Cohere, Adept, Crusoe, Suno | Queued |
 | Software and SaaS | Stripe, Vercel, Figma, Shopify, Canva, StackBlitz, Gusto, Rippling, Deel, Flexport, Superhuman, 37signals, Kit, beehiiv, Pieter Levels, Gumroad | Queued |
 | Fintech | Moniepoint, Paystack, PiggyVest, Chowdeck, Kuda, Flutterwave, Paga, Interswitch, Zerodha, CRED, Coinbase, Robinhood, Revolut, Nubank, Wise, Kalshi | Queued |
 | Marketplaces | Airbnb, DoorDash, OYO, Gojek, Grab, Rappi, Mercado Libre, Instacart, Lyft, Sea | Queued |
@@ -50,3 +51,5 @@ Each profile should answer:
 
 - [Cognition, Perplexity, Harvey, Mistral, ElevenLabs, Replit and Sierra — profiles and funding](../06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-2-FUNDING.md)
 - [Funding history appendix for Mercor, Cursor, Lovable and Gamma](../06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-1.md#funding-and-investor-histories--batch-1)
+
+- [AI and developer tools — batch 3](../06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-3.md)
