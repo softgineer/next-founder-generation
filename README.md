@@ -26,6 +26,13 @@ This is a working curriculum, not a list of overnight-success stories. It studie
 | 08 | Reusable business templates |
 | 09 | 12-week implementation roadmap |
 
+## New research modules
+
+- [Marketing and growth leaders](05-FOUNDER-LIBRARY/MARKETING-AND-GROWTH-LEADERS.md)
+- [Branding and category design](05-FOUNDER-LIBRARY/BRANDING-AND-CATEGORY-DESIGN.md)
+- [Recent high-reach campaign case studies](06-CASE-STUDIES/RECENT-VIRAL-CAMPAIGNS.md)
+- [Revenue, growth and challenge research](05-FOUNDER-LIBRARY/REVENUE-AND-CHALLENGE-RESEARCH.md)
+
 ## How we study founders
 
 We study decisions and mechanisms—not celebrity status. Each profile should distinguish founders from early employees and investors, verify roles and dates, identify the actual business model, and link to credible sources. We do not guess a person's age or label someone Gen Z without evidence.
