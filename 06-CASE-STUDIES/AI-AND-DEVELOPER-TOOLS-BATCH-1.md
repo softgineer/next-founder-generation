@@ -227,3 +227,68 @@ Gamma said it reached $100M ARR with about $23M in initial funding and had been 
 | Trust is a growth asset | Security, reliability and honest claims matter more as customers become larger. | What data, uptime, support or compliance promise must you be able to keep? |
 
 **Important:** these are mechanisms to study, not proof that every startup should pursue venture-scale growth. A Nigerian founder should adapt the model to local purchasing power, payment rails, connectivity, customer acquisition costs and available capital.
+
+
+---
+
+# Funding and investor histories — batch 1
+
+**Important:** the company profiles above focus on product, growth and operating challenges. This appendix adds public funding milestones. Historical databases sometimes disagree on dates, round labels and totals; company announcements and reputable reporting take priority. Private deal terms and investor checklists are generally confidential.
+
+## Mercor — funding history
+| Date | Round | Amount / valuation | Investors |
+|---|---|---|---|
+| Jan 2024 | Seed | $3.6M | Led by General Catalyst; Scott Sandell (NEA), Soma Capital, Link Ventures and 2 | Twelve Angels participated. |
+| Sep 2024 | Series A | $30M at $250M valuation | Led by Benchmark (Victor Lazarte and Bill Gurley); General Catalyst, Peter Thiel, Jack Dorsey, Adam D'Angelo, Larry Summers, Chris Ré and others participated. |
+| 2025 | Later growth round(s) | Public reporting varies; verify each announcement | Benchmark and other existing investors continued backing the company. |
+| 2026 | Series D | $750M at $20B valuation | Benchmark, Felicis, General Catalyst, Apollo-managed funds, NVIDIA, Salesforce Ventures, Sapphire Ventures, StepStone and others. Announcement included an employee tender component. |
+
+**What the public evidence suggests investors valued:** founders who bootstrapped to seven-figure ARR before the first public round, a large vetted talent pool, an AI-enabled hiring product, and a market opportunity around expert labour. The exact private diligence checklist was not published.
+
+Sources: https://www.mercor.com/blog/1/ ; https://www.prnewswire.com/news-releases/mercor-raises-30m-series-a-at-a-250m-valuation-to-create-jobs-with-ai-302252449.html ; https://www.mercor.com/blog/series-d/
+
+## Cursor / Anysphere — funding history
+| Date | Round | Amount / valuation | Investors |
+|---|---|---|---|
+| 2022 | Early seed | Dealroom reports a small $200K seed entry; treat as database-reported | Alameda Research listed. |
+| Oct 2023 | Seed | $8M | Led by OpenAI Startup Fund; Nat Friedman, Arash Ferdowsi and other angels participated. |
+| Aug 2024 | Series A | $60M | Andreessen Horowitz, Thrive Capital, OpenAI and prominent operator angels including Jeff Dean and Noam Brown. |
+| Dec 2024 | Series B | $105M | Benchmark, a16z and Thrive Capital reported. |
+| Jun 2025 | Series C | $900M | Led by Accel, with a16z, Thrive Capital and DST Global. |
+| Nov 2025 | Series D | $2.3B reported | Accel, a16z, Thrive, DST Global, Nvidia, Coatue and Alphabet/Google reported by Dealroom. |
+
+**What the public evidence suggests investors valued:** an AI-native developer workflow, strong adoption by professional engineers, a high-calibre technical team, and a product that became part of a daily workflow. Cursor's August 2024 announcement cited more than 40,000 customers and a strong technical team. It did not disclose exact investor underwriting requirements.
+
+Sources: https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/ ; https://cursor.com/en-US/blog/series-a ; https://app.dealroom.co/companies/anysphere_cursor
+
+## Lovable — funding history
+| Date | Round | Amount / valuation | Investors |
+|---|---|---|---|
+| 2025 | Series A | $200M at $1.8B valuation (reported) | Investors included Accel and other existing backers; verify the company's archived announcement for the final syndicate. |
+| Dec 2025 | Series B | $330M at $6.6B valuation | Led by CapitalG and Menlo Ventures' Anthology fund; NVentures, Salesforce Ventures, Databricks Ventures, T.Capital, Atlassian Ventures, HubSpot Ventures, Khosla, DST Global, EQT Growth, Accel, Creandum and Evantic participated. |
+| Aug 2026 | Series C | $400M at $13.3B valuation | Led by Menlo Ventures and Scaleup Europe Fund (EQT); Balderton, Carmignac, Kaszek, LTS Growth, Tencent, World Innovation Lab, Regent and returning investors participated. |
+
+**What the public evidence suggests investors valued:** rapid product adoption, a huge non-programmer builder market, a simple self-serve product, projects becoming real businesses, and growing enterprise usage. The company cited 60M+ projects and 900M+ monthly visits to Lovable-built apps in its Series C announcement. These are company metrics, not audited financial statements.
+
+Sources: https://techcrunch.com/2025/12/18/vibe-coding-startup-lovable-raises-330m-at-a-6-6b-valuation/ ; https://lovable.dev/blog/series-b ; https://lovable.dev/blog/series-c
+
+## Gamma — funding history
+| Date | Round | Amount / valuation | Investors |
+|---|---|---|---|
+| Nov 2025 | Series B | $68M at $2.1B valuation | Led by Andreessen Horowitz; Accel, Uncork Capital, South Park Commons, Script Capital and others participated. Round included a secondary component for early employees. |
+
+Gamma reported reaching $100M ARR profitably with only $23M in initial funding. The founders described a late-2022 pivot to AI when the company had about 60,000 users and a little over a year of runway. The Series B announcement did not publish a full earlier-round-by-round funding ledger.
+
+**What the public evidence suggests investors valued:** profitable growth, a focused team, a large global user base, product-led adoption and the ability to expand from presentations into broader AI creation tools.
+
+Source: https://gamma.app/insights/how-we-built-a-usd100m-business-differently
+
+## Investor requirement interpretation: do not mistake correlation for a rule
+
+The investor lists and milestones above do not reveal the exact internal investment committee memos. What can be inferred cautiously is that:
+- Mercor showed founder execution and early revenue before raising its Series A.
+- Cursor showed a differentiated developer product, customer adoption and technical talent.
+- Lovable demonstrated fast adoption and a large addressable builder market.
+- Gamma showed profitable ARR growth, capital efficiency and a successful product pivot.
+
+These are observable signals, not universal minimum requirements. Investors may also consider market timing, ownership target, fund reserves, portfolio conflicts, geography, founder references and risk appetite—many of which are not public.
