@@ -54,3 +54,8 @@ Learn one concept, study one real company, then apply the lesson to a real custo
 ## Important note
 
 This academy is educational. Company outcomes are context-dependent; a founder's success story is not a guarantee that copying their tactics will work.
+
+
+## Career and outreach resources
+
+- [Founder, company and hiring contacts directory](08-CAREER-AND-OUTREACH/FOUNDER-AND-HIRING-CONTACTS.md) — verified public recruiting inboxes, official careers portals, founder outreach rules, and email safety.
