@@ -67,3 +67,8 @@ Each profile should answer:
 ## Remaining company research queue
 
 The original watchlist is broad. Companies not yet given individual full profiles remain queued rather than falsely marked complete: Character.AI, Thinking Machines, Cohere (covered), Paga, Interswitch, Zerodha, CRED, Coinbase, Robinhood, Kalshi, Pieter Levels, OYO (covered), Rappi (covered), and additional company histories/verification for founder attributions and round syndicates. This tracker is a living research index, not a claim that every historical detail is public.
+
+
+## Career and outreach resources
+
+- [Founder, company and hiring contacts directory](08-CAREER-AND-OUTREACH/FOUNDER-AND-HIRING-CONTACTS.md) — verified public recruiting inboxes, official careers portals, founder outreach rules, and email safety.
