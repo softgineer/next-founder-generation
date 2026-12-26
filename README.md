@@ -36,6 +36,7 @@ This is a working curriculum, not a list of overnight-success stories. It studie
 - [Company-by-company research tracker](05-FOUNDER-LIBRARY/COMPANY-PROFILE-INDEX.md)
 - [AI and developer tools — research batch 1](06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-1.md)
 - [AI and developer tools — research batch 2 and funding](06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-2-FUNDING.md)
+- [AI and developer tools — research batch 3](06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-3.md)
 
 ## How we study founders
 
