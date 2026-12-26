@@ -72,3 +72,8 @@ The original watchlist is broad. Companies not yet given individual full profile
 ## Career and outreach resources
 
 - [Founder, company and hiring contacts directory](08-CAREER-AND-OUTREACH/FOUNDER-AND-HIRING-CONTACTS.md) — verified public recruiting inboxes, official careers portals, founder outreach rules, and email safety.
+
+
+## Creator and product opportunities
+
+- [Free product testing, gifting and brand ambassador opportunities](08-CAREER-AND-OUTREACH/FREE-PRODUCT-TESTING-AND-BRAND-GIFTING.md) — verified free product programmes, creator requirements, public emails/social channels, shipping caveats, and outreach templates.
