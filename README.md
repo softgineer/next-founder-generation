@@ -33,6 +33,9 @@ This is a working curriculum, not a list of overnight-success stories. It studie
 - [Recent high-reach campaign case studies](06-CASE-STUDIES/RECENT-VIRAL-CAMPAIGNS.md)
 - [Revenue, growth and challenge research](05-FOUNDER-LIBRARY/REVENUE-AND-CHALLENGE-RESEARCH.md)
 
+- [Company-by-company research tracker](05-FOUNDER-LIBRARY/COMPANY-PROFILE-INDEX.md)
+- [AI and developer tools — research batch 1](06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-1.md)
+
 ## How we study founders
 
 We study decisions and mechanisms—not celebrity status. Each profile should distinguish founders from early employees and investors, verify roles and dates, identify the actual business model, and link to credible sources. We do not guess a person's age or label someone Gen Z without evidence.
