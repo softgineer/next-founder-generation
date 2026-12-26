@@ -37,6 +37,11 @@ This is a working curriculum, not a list of overnight-success stories. It studie
 - [AI and developer tools — research batch 1](06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-1.md)
 - [AI and developer tools — research batch 2 and funding](06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-2-FUNDING.md)
 - [AI and developer tools — research batch 3](06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-3.md)
+- [AI and developer tools — research batch 4](06-CASE-STUDIES/AI-AND-DEVELOPER-TOOLS-BATCH-4.md)
+- [Software and SaaS research](06-CASE-STUDIES/SOFTWARE-SAAS-BATCH-1.md)
+- [Fintech and emerging-market finance research](06-CASE-STUDIES/FINTECH-AND-EMERGING-MARKETS-BATCH-1.md)
+- [Marketplaces and consumer brands research](06-CASE-STUDIES/MARKETPLACES-CONSUMER-BRANDS-BATCH-1.md)
+- [Regional founders and emerging markets](06-CASE-STUDIES/REGIONAL-FOUNDERS-AND-EMERGING-MARKETS.md)
 
 ## How we study founders
 
