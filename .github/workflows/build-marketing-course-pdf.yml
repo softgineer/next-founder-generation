@@ -1,0 +1,59 @@
+name: Build marketing course PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '10-MARKETING-COURSE/**'
+      - '.github/workflows/build-marketing-course-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: marketing-course-pdf
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install PDF tooling
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended texlive-plain-generic fonts-dejavu-core
+
+      - name: Generate PDF
+        run: |
+          mkdir -p 10-MARKETING-COURSE
+          pandoc 10-MARKETING-COURSE/COURSE.md \
+            --from=gfm \
+            --output=10-MARKETING-COURSE/Next-Generation-Marketing-Course.pdf \
+            --pdf-engine=xelatex \
+            --variable=geometry:margin=0.72in \
+            --variable=fontsize=10pt \
+            --variable=colorlinks=true \
+            --variable=linkcolor=blue \
+            --variable=mainfont="DejaVu Sans" \
+            --variable=monofont="DejaVu Sans Mono" \
+            --toc \
+            --toc-depth=2 \
+            --number-sections
+
+      - name: Commit generated PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 10-MARKETING-COURSE/Next-Generation-Marketing-Course.pdf
+          if git diff --cached --quiet; then
+            echo "PDF is already up to date."
+          else
+            git commit -m "Build marketing course PDF"
+            git push
+          fi
