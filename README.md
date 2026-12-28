@@ -26,6 +26,10 @@ This is a working curriculum, not a list of overnight-success stories. It studie
 | 08 | Reusable business templates |
 | 09 | 12-week implementation roadmap |
 
+## Complete marketing course
+
+- [Next-Generation Marketing Course](10-MARKETING-COURSE/README.md) — 12 modules covering customer research, positioning, offers, content, social/community, creator partnerships, search/email, paid media, analytics, retention and marketing leadership, with campaign examples and practical assignments.
+
 ## New research modules
 
 - [Marketing and growth leaders](05-FOUNDER-LIBRARY/MARKETING-AND-GROWTH-LEADERS.md)
